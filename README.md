@@ -1,6 +1,6 @@
 ## Hey there! 👋 I'm Adriano Dias
 
-I'm a Full Stack Developer from Brazil 🇧🇷 with 4 years of experience, always eager to learn and grow in the tech world. I love turning ideas into reality through code, building ERP systems, e-commerce platforms, payment integrations and APIs, and I use generative AI in my development workflow. 🤖
+I'm a Full Stack Developer from Brazil 🇧🇷 with 4 years of experience, always eager to learn and grow in the tech world. I love turning ideas into reality through code, building ERP systems, e-commerce platforms, payment integrations and APIs. 🤖
 
 ### Goals 🎯
 🧠 Improving my backend knowledge: Deepening my understanding of backend technologies.
